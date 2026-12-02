@@ -103,7 +103,7 @@ Currently pursuing practical flight training alongside my academic and engineeri
 
 **Technical**
 
-[Google Developer](https://g.dev/zzfernando) · [Credly](https://www.credly.com/users/zzfernando) · [Hugging Face](https://huggingface.co/zzfernando) · [Kaggle](https://www.kaggle.com/zzfernando) · [DEV Community](https://dev.to/zzfernando)
+[Google Developer](https://g.dev/zzfernando) · [Credly](https://www.credly.com/users/zzfernando) · [Hugging Face](https://huggingface.co/zzfernando) · [Kaggle](https://www.kaggle.com/zzfernando) · [DEV Community](https://dev.to/zzfernando) · [Medium](https://zzfernando.medium.com/)
 
 **Per Ardua ad Astra.**
 

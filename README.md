@@ -7,10 +7,10 @@
 **AI Engineer · AI Researcher · Software Engineer**
 
 [![GitHub](https://img.shields.io/badge/GitHub-zzfernando-181717?style=flat&logo=github)](https://github.com/zzfernando)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-zzfernando-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/zzfernando)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-zzfernando-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/zzfernando/)
 [![Website](https://img.shields.io/badge/Website-kavinsky.net-000000?style=flat)](https://kavinsky.net)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8188--7807-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8188-7807)
-[![Lattes](https://img.shields.io/badge/Lattes-6508343705598182-0055A4?style=flat)](http://lattes.cnpq.br/6508343705598182)
+[![Lattes](https://img.shields.io/badge/Lattes-6508343705598182-0055A4?style=flat)](https://lattes.cnpq.br/6508343705598182)
 
 **M.Sc. Researcher in Artificial Intelligence @ UFRGS · ExpLAIn Laboratory**
 
@@ -93,7 +93,17 @@ Currently pursuing practical flight training alongside my academic and engineeri
 [![GitHub Stars](https://img.shields.io/github/stars/zzfernando?style=flat&logo=github)](https://github.com/zzfernando)
 [![Profile Views](https://komarev.com/ghpvc/?username=zzfernando&label=Profile%20views&color=0A66C2&style=flat)](https://github.com/zzfernando)
 
-**Official profiles:** [kavinsky.net](https://kavinsky.net/) · [LinkedIn](https://linkedin.com/in/zzfernando) · [ORCID](https://orcid.org/0009-0005-8188-7807) · [Lattes](http://lattes.cnpq.br/6508343705598182)
+**Official profiles**
+
+[Website](https://kavinsky.net/) · [LinkedIn](https://www.linkedin.com/in/zzfernando/) · [JSON Resume](https://jsonresume.org/@zzfernando) · [Gravatar](https://gravatar.com/zzfernando)
+
+**Academic**
+
+[ORCID](https://orcid.org/0009-0005-8188-7807) · [Lattes](https://lattes.cnpq.br/6508343705598182) · [OpenReview](https://openreview.net/profile?id=~Fernando_Kavinsky1) · [Web of Science](https://www.webofscience.com/wos/author/record/RPE-2414-2026) · [ResearchGate](https://www.researchgate.net/profile/Fernando-Silveira-24)
+
+**Technical**
+
+[Google Developer](https://g.dev/zzfernando) · [Credly](https://www.credly.com/users/zzfernando) · [Hugging Face](https://huggingface.co/zzfernando) · [Kaggle](https://www.kaggle.com/zzfernando) · [DEV Community](https://dev.to/zzfernando)
 
 **Per Ardua ad Astra.**
 
